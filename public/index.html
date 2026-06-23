@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alta de cliente · Comercio exterior</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">
+        <img class="brand-logo" src="https://www.vermur.com/img/LOGOTIPO.png" alt="Vermur Logistics" />
+      </span>
+      <div>
+        <div class="brand-sub">Alta de cliente · Manifestación de Valor</div>
+      </div>
+    </div>
+    <div class="folio" id="folio" hidden>
+      <span class="folio-label">Folio</span>
+      <span class="folio-id" id="folioId">—</span>
+    </div>
+  </header>
+
+  <main class="layout" id="app">
+    <!-- Estado de carga inicial -->
+    <div class="loading" id="loading">Cargando formulario…</div>
+
+    <!-- Stepper lateral -->
+    <aside class="stepper" id="stepper" hidden></aside>
+
+    <!-- Contenido del formulario -->
+    <section class="panel" id="panel" hidden></section>
+
+    <!-- Pantalla final -->
+    <section class="done" id="done" hidden>
+      <div class="stamp">RECIBIDO</div>
+      <h2>Etapa <em>completada</em></h2>
+      <p id="doneMsg"></p>
+      <div class="resume-box">
+        <p class="resume-label">Para continuar después sin volver a capturar lo mismo, guarda este enlace:</p>
+        <code class="resume-link" id="resumeLink"></code>
+        <button class="btn-ghost" id="copyResume" type="button">Copiar enlace</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Tus datos y archivos se envían de forma segura al área de altas. · Querétaro, México
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
